@@ -1,0 +1,27 @@
+AttarKit — file manifest
+index.html            the whole app (single file)
+attarkit-hero.webp    hero photograph (AI-generated, warm editorial)
+attarkit-flatlay.webp perfumer's bench photograph (AI-generated)
+qa-test.js            headless jsdom QA (49 assertions)
+README.md             what it does, the maths, worked examples
+favicon.svg           drop mark
+404.html              not-found page
+robots.txt            crawler rules
+sitemap.xml           sitemap
+.nojekyll             serve files as-is on GitHub Pages
+LICENSE               MIT
+CHANGELOG.md          release notes
+GUIDES.md             guide index
+FAQ.md                common questions
+PRIVACY.md            local-only data promise
+ACCESSIBILITY.md      accessibility notes
+CONTRIBUTING.md       how to contribute
+NOTES.md              scent note families
+DILUTION.md           strength maths
+MACERATION.md         rest times
+SHELF.md              shelf tracking
+LAYERING.md           layering pairs
+EXAMPLES.md           worked examples
+CARE.md               bottle care
+ROADMAP.md            what may come next
+MANIFEST.txt          this file
